@@ -8,14 +8,15 @@ You can use your graphical interface to perform the installation but command lin
 
 * Create the plugins directory if it does not exist
    
-    mkdir -p ~/.gnome2/rhythmbox/plugins
+    `mkdir -p ~/.gnome2/rhythmbox/plugins`
+
 * Remove the old version of this plugin if one exists
 
-    rm -rf ~/.gnome2/rhythmbox/plugins/artistprefix
+    `rm -rf ~/.gnome2/rhythmbox/plugins/artistprefix`
 
 * Unpack the code into the plugins directory (replace X with the version number)
 
-    tar -zxvf artistprefix-X.tar.gz
+    `tar -zxvf artistprefix-X.tar.gz`
 
 # System Installation (for experts)
 These instructions allow you to install this plugin for all users on your system. You require root access to use this installation method so this is considered an expert installation.
